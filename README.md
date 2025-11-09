@@ -5,6 +5,10 @@
 
 An MCP (Model Context Protocol) server that provides access to the [LittleSis API](https://littlesis.org/api) for tracking corporate power and accountability relationships.
 
+<a href="https://glama.ai/mcp/servers/@code-rabi/littlesis-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@code-rabi/littlesis-mcp/badge" alt="LittleSis MCP server" />
+</a>
+
 ### Installing via Smithery
 
 To install littlesis-mcp for Claude Desktop automatically via [Smithery](https://smithery.ai/server/@code-rabi/littlesis-mcp):
